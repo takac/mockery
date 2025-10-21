@@ -155,6 +155,7 @@ func NewRootConfig(
 		log.Debug().Str("config-file", configFile).Msg("config file found")
 	}
 	rootConfig.configFile = configFile
+	rootConfig.ConfigFile = &configFile
 
 	koanfTags := conf.koanfTagNames()
 	if err := k.Load(
